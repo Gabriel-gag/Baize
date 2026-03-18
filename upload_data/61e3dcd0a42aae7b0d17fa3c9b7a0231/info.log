@@ -1,0 +1,7 @@
+2026-03-18 11:51:05,771 - INFO - Detected column Protein.Group as Uniprot ID.
+2026-03-18 11:51:05,781 - INFO - Detected sample columns: ['b1_9_rep', 'b1_7', 'b1_2', 'b1_3', 'b1_6', 'b1_pool', 'b1_5', 'b1_1', 'b1_9', 'b1_4', 'b1_8', 'b1_10', 'b2_4', 'b2_8', 'b2_6', 'b2_9', 'b2_3', 'b2_1', 'b2_10', 'b2_7', 'b2_2', 'b2_pool', 'b2_5', 'b2_9_rep']
+2026-03-18 11:51:07,287 - INFO - 127.0.0.1 - - [18/Mar/2026 11:51:07] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-18 11:51:07,305 - INFO - 127.0.0.1 - - [18/Mar/2026 11:51:07] "GET /Baize/img?pageUUID=6cb5f91d-8a8b-421e-952f-060fad538982&imgType=platelet HTTP/1.1" 200 -
+2026-03-18 11:51:07,307 - INFO - 127.0.0.1 - - [18/Mar/2026 11:51:07] "GET /Baize/img?pageUUID=6cb5f91d-8a8b-421e-952f-060fad538982&imgType=rbc HTTP/1.1" 200 -
+2026-03-18 11:51:07,308 - INFO - 127.0.0.1 - - [18/Mar/2026 11:51:07] "GET /Baize/img?pageUUID=6cb5f91d-8a8b-421e-952f-060fad538982&imgType=coagulation HTTP/1.1" 200 -
+2026-03-18 11:51:16,155 - INFO -  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\containmination_index_calculation.py', reloading

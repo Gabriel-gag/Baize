@@ -1,0 +1,35 @@
+2026-03-18 11:28:11,340 - INFO - Detected column Protein.Group as Uniprot ID.
+2026-03-18 11:28:11,351 - INFO - Detected sample columns: ['b1_9_rep', 'b1_7', 'b1_2', 'b1_3', 'b1_6', 'b1_pool', 'b1_5', 'b1_1', 'b1_9', 'b1_4', 'b1_8', 'b1_10', 'b2_4', 'b2_8', 'b2_6', 'b2_9', 'b2_3', 'b2_1', 'b2_10', 'b2_7', 'b2_2', 'b2_pool', 'b2_5', 'b2_9_rep']
+2026-03-18 11:28:12,395 - INFO - 127.0.0.1 - - [18/Mar/2026 11:28:12] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-18 11:28:12,415 - INFO - 127.0.0.1 - - [18/Mar/2026 11:28:12] "GET /Baize/img?pageUUID=42a4c90c-f778-4b9c-90bf-0dd7cc77ae51&imgType=platelet HTTP/1.1" 200 -
+2026-03-18 11:28:12,415 - INFO - 127.0.0.1 - - [18/Mar/2026 11:28:12] "GET /Baize/img?pageUUID=42a4c90c-f778-4b9c-90bf-0dd7cc77ae51&imgType=rbc HTTP/1.1" 200 -
+2026-03-18 11:28:12,415 - INFO - 127.0.0.1 - - [18/Mar/2026 11:28:12] "GET /Baize/img?pageUUID=42a4c90c-f778-4b9c-90bf-0dd7cc77ae51&imgType=coagulation HTTP/1.1" 200 -
+2026-03-18 11:28:24,160 - INFO - 127.0.0.1 - - [18/Mar/2026 11:28:24] "GET /Baize/downFile?pageUUID=42a4c90c-f778-4b9c-90bf-0dd7cc77ae51 HTTP/1.1" 200 -
+2026-03-18 11:28:26,805 - INFO - 127.0.0.1 - - [18/Mar/2026 11:28:26] "GET /Baize HTTP/1.1" 200 -
+2026-03-18 11:28:26,837 - INFO - 127.0.0.1 - - [18/Mar/2026 11:28:26] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-18 11:28:26,840 - INFO - 127.0.0.1 - - [18/Mar/2026 11:28:26] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-18 11:28:26,844 - INFO - 127.0.0.1 - - [18/Mar/2026 11:28:26] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-18 11:28:26,847 - INFO - 127.0.0.1 - - [18/Mar/2026 11:28:26] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-18 11:28:26,953 - INFO - 127.0.0.1 - - [18/Mar/2026 11:28:26] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-18 11:28:30,342 - INFO - upload_sample: pageUUID: 565b24f0-31ed-4141-9e6b-c0ca282954b5, fileName: pg_matrix.csv
+2026-03-18 11:28:30,348 - INFO - 127.0.0.1 - - [18/Mar/2026 11:28:30] "POST /Baize/uploadProtein HTTP/1.1" 200 -
+2026-03-18 11:28:31,193 - INFO - Detected column Protein.Group as Uniprot ID.
+2026-03-18 11:28:31,204 - INFO - Detected sample columns: ['b1_9_rep', 'b1_7', 'b1_2', 'b1_3', 'b1_6', 'b1_pool', 'b1_5', 'b1_1', 'b1_9', 'b1_4', 'b1_8', 'b1_10', 'b2_4', 'b2_8', 'b2_6', 'b2_9', 'b2_3', 'b2_1', 'b2_10', 'b2_7', 'b2_2', 'b2_pool', 'b2_5', 'b2_9_rep']
+2026-03-18 11:28:32,301 - INFO - 127.0.0.1 - - [18/Mar/2026 11:28:32] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-18 11:28:32,317 - INFO - 127.0.0.1 - - [18/Mar/2026 11:28:32] "GET /Baize/img?pageUUID=565b24f0-31ed-4141-9e6b-c0ca282954b5&imgType=platelet HTTP/1.1" 200 -
+2026-03-18 11:28:32,317 - INFO - 127.0.0.1 - - [18/Mar/2026 11:28:32] "GET /Baize/img?pageUUID=565b24f0-31ed-4141-9e6b-c0ca282954b5&imgType=rbc HTTP/1.1" 200 -
+2026-03-18 11:28:32,319 - INFO - 127.0.0.1 - - [18/Mar/2026 11:28:32] "GET /Baize/img?pageUUID=565b24f0-31ed-4141-9e6b-c0ca282954b5&imgType=coagulation HTTP/1.1" 200 -
+2026-03-18 11:50:26,766 - INFO - 127.0.0.1 - - [18/Mar/2026 11:50:26] "GET /Baize HTTP/1.1" 200 -
+2026-03-18 11:50:26,852 - INFO - 127.0.0.1 - - [18/Mar/2026 11:50:26] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-18 11:50:26,855 - INFO - 127.0.0.1 - - [18/Mar/2026 11:50:26] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-18 11:50:26,860 - INFO - 127.0.0.1 - - [18/Mar/2026 11:50:26] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-18 11:50:26,863 - INFO - 127.0.0.1 - - [18/Mar/2026 11:50:26] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-18 11:50:27,033 - INFO - 127.0.0.1 - - [18/Mar/2026 11:50:27] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-18 11:50:30,550 - INFO - upload_sample: pageUUID: 7c0ed0dd-777e-41a6-b123-23ec0fc36a37, fileName: pg_matrix.csv
+2026-03-18 11:50:30,563 - INFO - 127.0.0.1 - - [18/Mar/2026 11:50:30] "POST /Baize/uploadProtein HTTP/1.1" 200 -
+2026-03-18 11:50:31,893 - INFO - Detected column Protein.Group as Uniprot ID.
+2026-03-18 11:50:31,932 - INFO - Detected sample columns: ['b1_9_rep', 'b1_7', 'b1_2', 'b1_3', 'b1_6', 'b1_pool', 'b1_5', 'b1_1', 'b1_9', 'b1_4', 'b1_8', 'b1_10', 'b2_4', 'b2_8', 'b2_6', 'b2_9', 'b2_3', 'b2_1', 'b2_10', 'b2_7', 'b2_2', 'b2_pool', 'b2_5', 'b2_9_rep']
+2026-03-18 11:50:33,526 - INFO - 127.0.0.1 - - [18/Mar/2026 11:50:33] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-18 11:50:33,547 - INFO - 127.0.0.1 - - [18/Mar/2026 11:50:33] "GET /Baize/img?pageUUID=7c0ed0dd-777e-41a6-b123-23ec0fc36a37&imgType=rbc HTTP/1.1" 200 -
+2026-03-18 11:50:33,549 - INFO - 127.0.0.1 - - [18/Mar/2026 11:50:33] "GET /Baize/img?pageUUID=7c0ed0dd-777e-41a6-b123-23ec0fc36a37&imgType=coagulation HTTP/1.1" 200 -
+2026-03-18 11:50:33,549 - INFO - 127.0.0.1 - - [18/Mar/2026 11:50:33] "GET /Baize/img?pageUUID=7c0ed0dd-777e-41a6-b123-23ec0fc36a37&imgType=platelet HTTP/1.1" 200 -

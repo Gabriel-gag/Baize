@@ -1,0 +1,17 @@
+2026-03-18 11:51:25,041 - INFO - Urine white/black lists loaded successfully.
+2026-03-18 11:51:25,140 - INFO - Detected column Protein.Group as Uniprot ID.
+2026-03-18 11:51:25,150 - INFO - Detected sample columns: ['b1_9_rep', 'b1_7', 'b1_2', 'b1_3', 'b1_6', 'b1_pool', 'b1_5', 'b1_1', 'b1_9', 'b1_4', 'b1_8', 'b1_10', 'b2_4', 'b2_8', 'b2_6', 'b2_9', 'b2_3', 'b2_1', 'b2_10', 'b2_7', 'b2_2', 'b2_pool', 'b2_5', 'b2_9_rep']
+2026-03-18 11:51:27,136 - INFO - 127.0.0.1 - - [18/Mar/2026 11:51:27] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-18 11:51:27,150 - INFO - 127.0.0.1 - - [18/Mar/2026 11:51:27] "GET /Baize/img?pageUUID=b22e2d7c-f1c0-45c3-b2aa-1efd23a693d1&imgType=platelet HTTP/1.1" 200 -
+2026-03-18 11:51:27,151 - INFO - 127.0.0.1 - - [18/Mar/2026 11:51:27] "GET /Baize/img?pageUUID=b22e2d7c-f1c0-45c3-b2aa-1efd23a693d1&imgType=rbc HTTP/1.1" 200 -
+2026-03-18 11:51:27,153 - INFO - 127.0.0.1 - - [18/Mar/2026 11:51:27] "GET /Baize/img?pageUUID=b22e2d7c-f1c0-45c3-b2aa-1efd23a693d1&imgType=coagulation HTTP/1.1" 200 -
+2026-03-18 11:52:26,071 - INFO - Urine white/black lists loaded successfully.
+2026-03-18 11:52:26,071 - INFO - Urine white/black lists loaded successfully.
+2026-03-18 11:52:26,171 - INFO - Detected column Protein.Group as Uniprot ID.
+2026-03-18 11:52:26,171 - INFO - Detected column Protein.Group as Uniprot ID.
+2026-03-18 11:52:26,183 - INFO - Detected sample columns: ['b1_9_rep', 'b1_7', 'b1_2', 'b1_3', 'b1_6', 'b1_pool', 'b1_5', 'b1_1', 'b1_9', 'b1_4', 'b1_8', 'b1_10', 'b2_4', 'b2_8', 'b2_6', 'b2_9', 'b2_3', 'b2_1', 'b2_10', 'b2_7', 'b2_2', 'b2_pool', 'b2_5', 'b2_9_rep']
+2026-03-18 11:52:26,183 - INFO - Detected sample columns: ['b1_9_rep', 'b1_7', 'b1_2', 'b1_3', 'b1_6', 'b1_pool', 'b1_5', 'b1_1', 'b1_9', 'b1_4', 'b1_8', 'b1_10', 'b2_4', 'b2_8', 'b2_6', 'b2_9', 'b2_3', 'b2_1', 'b2_10', 'b2_7', 'b2_2', 'b2_pool', 'b2_5', 'b2_9_rep']
+2026-03-18 11:52:27,904 - INFO - 127.0.0.1 - - [18/Mar/2026 11:52:27] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-18 11:52:27,904 - INFO - 127.0.0.1 - - [18/Mar/2026 11:52:27] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-18 11:52:47,582 - INFO -  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\containmination_index_calculation.py', reloading
+2026-03-18 11:52:47,582 - INFO -  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\containmination_index_calculation.py', reloading

@@ -156,6 +156,17 @@ def main(base_save_dir, pg_matrix):
     # os.makedirs(f"{file_name}_OmniProt_contamination_Calculation",exist_ok=True)
     log_path = os.path.join(base_save_dir, 'info.log')
     logger = setup_logging(log_path)
+    # CARREGAR LISTAS DE URINA (EXTRAÍDAS DO ARTIGO)
+    try:
+        white_list_path = os.path.join(os.getcwd(), "lista_branca_urina.csv")
+        black_list_path = os.path.join(os.getcwd(), "lista_negra_sangue.csv")
+        
+        urine_white = pd.read_csv(white_list_path)['Gene'].tolist()
+        urine_black = pd.read_csv(black_list_path)['Gene'].tolist()
+        logger.info("Urine white/black lists loaded successfully.")
+    except Exception as e:
+        logger.error(f"Could not load urine lists: {e}. Using empty lists.")
+        urine_white, urine_black = [], []
 
     platelet_marker = ["P48059", "P04899", "Q15286", "P06576", "Q93084", "P05556", "P48735", "P40197", "P24557",
                        "P05141", "P30048", "P14625", "P23229", "O60610", "O43182", "P10809", "P10720", "Q8TC12",
@@ -237,13 +248,15 @@ def main(base_save_dir, pg_matrix):
     pg_matrix = pg_matrix[missing_rate < 0.5]
 
     png_name_list = ['Platelet_contamination_index_profile.png', 'Erythrocyte_contamination_index_profile.png',
-                     'Coagulation_contamination_index_profile.png']
+                     'Coagulation_contamination_index_profile.png','Urine_purity_index_profile.png','Urine_blood_contamination_profile.png']
     with PdfPages(os.path.join(outfile_prefix, 'OmniProt-based Plasma Contamination Index Profile.pdf')) as pdf:
 
         analyses = [
             ("platelet", platelet_marker, platelet_spline, 0.009, "#2d56a6", "Platelet contamination index"),
             ("rbc", rbc_marker, rbc_spline, 0.1, "#8e2122", "Red blood cell contamination index"),
-            ("coagulation", coagulation_marker, 1, None, "#e19273", "Coagulation contamination index", True)
+            ("coagulation", coagulation_marker, 1, None, "#e19273", "Coagulation contamination index", True),
+            ("urine_purity", urine_white, 1, 0.1, "#228b22", "Urine Purity Index (White List)"),
+            ("urine_blood", urine_black, 1, 0.05, "#4b0082", "Urine Blood Contamination (Black List)")
         ]
 
         results = {}
@@ -251,6 +264,11 @@ def main(base_save_dir, pg_matrix):
         for dd_index, analysis in enumerate(analyses):
             name, markers, model, n, color, title = analysis[:6]
             reverse = len(analysis) > 6 and analysis[6]
+            
+            # Se a lista de marcadores estiver vazia (ex: erro no CSV), pula
+            if not markers:
+                logger.warning(f"Skipping {name} analysis: No markers found.")
+                continue
 
             df = contamination_index(
                 markers,
