@@ -1,0 +1,18 @@
+2026-03-19 11:33:24,846 - INFO - Urine lists loaded successfully.
+2026-03-19 11:33:24,852 - INFO - No Uniprot ID or Gene ID column detected. Using the first column as the Uniprot ID column; please check whether the first column of the input file contains Uniprot IDs!
+2026-03-19 11:33:24,853 - ERROR - containmination_index_calculation error:
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\baize_router.py", line 125, in calc
+    containmination_index_calculation.main(each_base_save_dir, pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 271, in main
+    pg_matrix[col] = pg_matrix[col].str.upper()
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\accessor.py", line 224, in __get__
+    accessor_obj = self._accessor(obj)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\strings\accessor.py", line 194, in __init__
+    self._inferred_dtype = self._validate(data)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\strings\accessor.py", line 248, in _validate
+    raise AttributeError("Can only use .str accessor with string values!")
+AttributeError: Can only use .str accessor with string values!
+2026-03-19 11:33:24,857 - INFO - 127.0.0.1 - - [19/Mar/2026 11:33:24] "POST /Baize/calc HTTP/1.1" 200 -

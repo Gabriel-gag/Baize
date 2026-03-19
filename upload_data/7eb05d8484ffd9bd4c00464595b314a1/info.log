@@ -1,0 +1,11 @@
+2026-03-19 11:13:12,198 - INFO - Urine lists loaded successfully.
+2026-03-19 11:13:12,306 - INFO - Detected column Protein.Group as Uniprot ID.
+2026-03-19 11:13:12,325 - INFO - Detected sample columns: ['b1_9_rep', 'b1_7', 'b1_2', 'b1_3', 'b1_6', 'b1_pool', 'b1_5', 'b1_1', 'b1_9', 'b1_4', 'b1_8', 'b1_10', 'b2_4', 'b2_8', 'b2_6', 'b2_9', 'b2_3', 'b2_1', 'b2_10', 'b2_7', 'b2_2', 'b2_pool', 'b2_5', 'b2_9_rep']
+2026-03-19 11:13:14,693 - INFO - 127.0.0.1 - - [19/Mar/2026 11:13:14] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:13:14,714 - INFO - 127.0.0.1 - - [19/Mar/2026 11:13:14] "GET /Baize/img?pageUUID=1862531b-3dce-491e-9019-a9a66fddb20b&imgType=platelet HTTP/1.1" 200 -
+2026-03-19 11:13:14,715 - INFO - 127.0.0.1 - - [19/Mar/2026 11:13:14] "GET /Baize/img?pageUUID=1862531b-3dce-491e-9019-a9a66fddb20b&imgType=rbc HTTP/1.1" 200 -
+2026-03-19 11:13:14,718 - INFO - 127.0.0.1 - - [19/Mar/2026 11:13:14] "GET /Baize/img?pageUUID=1862531b-3dce-491e-9019-a9a66fddb20b&imgType=coagulation HTTP/1.1" 200 -
+2026-03-19 11:13:14,724 - INFO - 127.0.0.1 - - [19/Mar/2026 11:13:14] "GET /Baize/img?pageUUID=1862531b-3dce-491e-9019-a9a66fddb20b&imgType=urine_purity HTTP/1.1" 200 -
+2026-03-19 11:13:14,729 - INFO - 127.0.0.1 - - [19/Mar/2026 11:13:14] "GET /Baize/img?pageUUID=1862531b-3dce-491e-9019-a9a66fddb20b&imgType=urine_blood HTTP/1.1" 200 -
+2026-03-19 11:13:14,736 - INFO - 127.0.0.1 - - [19/Mar/2026 11:13:14] "GET /Baize/img?pageUUID=1862531b-3dce-491e-9019-a9a66fddb20b&imgType=urine_risk HTTP/1.1" 200 -
+2026-03-19 11:24:08,660 - INFO -  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\baize_router.py', reloading

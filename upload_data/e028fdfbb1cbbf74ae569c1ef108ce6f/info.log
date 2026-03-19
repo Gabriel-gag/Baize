@@ -1,0 +1,23 @@
+2026-03-19 10:39:54,056 - INFO - Urine white/black lists loaded successfully.
+2026-03-19 10:39:54,161 - INFO - Detected column Protein.Group as Uniprot ID.
+2026-03-19 10:39:54,213 - INFO - Detected sample columns: ['b1_9_rep', 'b1_7', 'b1_2', 'b1_3', 'b1_6', 'b1_pool', 'b1_5', 'b1_1', 'b1_9', 'b1_4', 'b1_8', 'b1_10', 'b2_4', 'b2_8', 'b2_6', 'b2_9', 'b2_3', 'b2_1', 'b2_10', 'b2_7', 'b2_2', 'b2_pool', 'b2_5', 'b2_9_rep']
+2026-03-19 10:39:56,547 - INFO - 127.0.0.1 - - [19/Mar/2026 10:39:56] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 10:39:56,564 - INFO - 127.0.0.1 - - [19/Mar/2026 10:39:56] "GET /Baize/img?pageUUID=220daabd-ce1c-44e9-81ec-34f24c9c675d&imgType=platelet HTTP/1.1" 200 -
+2026-03-19 10:39:56,565 - INFO - 127.0.0.1 - - [19/Mar/2026 10:39:56] "GET /Baize/img?pageUUID=220daabd-ce1c-44e9-81ec-34f24c9c675d&imgType=rbc HTTP/1.1" 200 -
+2026-03-19 10:39:56,567 - INFO - 127.0.0.1 - - [19/Mar/2026 10:39:56] "GET /Baize/img?pageUUID=220daabd-ce1c-44e9-81ec-34f24c9c675d&imgType=coagulation HTTP/1.1" 200 -
+2026-03-19 10:55:19,640 - INFO - 127.0.0.1 - - [19/Mar/2026 10:55:19] "GET /Baize HTTP/1.1" 200 -
+2026-03-19 10:55:19,718 - INFO - 127.0.0.1 - - [19/Mar/2026 10:55:19] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-19 10:55:19,725 - INFO - 127.0.0.1 - - [19/Mar/2026 10:55:19] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 10:55:19,725 - INFO - 127.0.0.1 - - [19/Mar/2026 10:55:19] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 10:55:19,818 - INFO - 127.0.0.1 - - [19/Mar/2026 10:55:19] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-19 10:55:19,981 - INFO - 127.0.0.1 - - [19/Mar/2026 10:55:19] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-19 10:55:23,359 - INFO - upload_sample: pageUUID: 4504f725-e79f-4a41-ac96-09cef87eebfe, fileName: pg_matrix.csv
+2026-03-19 10:55:23,365 - INFO - 127.0.0.1 - - [19/Mar/2026 10:55:23] "POST /Baize/uploadProtein HTTP/1.1" 200 -
+2026-03-19 10:55:37,072 - INFO - Urine white/black lists loaded successfully.
+2026-03-19 10:55:37,187 - INFO - Detected column Protein.Group as Uniprot ID.
+2026-03-19 10:55:37,235 - INFO - Detected sample columns: ['b1_9_rep', 'b1_7', 'b1_2', 'b1_3', 'b1_6', 'b1_pool', 'b1_5', 'b1_1', 'b1_9', 'b1_4', 'b1_8', 'b1_10', 'b2_4', 'b2_8', 'b2_6', 'b2_9', 'b2_3', 'b2_1', 'b2_10', 'b2_7', 'b2_2', 'b2_pool', 'b2_5', 'b2_9_rep']
+2026-03-19 10:55:39,159 - INFO - 127.0.0.1 - - [19/Mar/2026 10:55:39] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 10:55:39,178 - INFO - 127.0.0.1 - - [19/Mar/2026 10:55:39] "GET /Baize/img?pageUUID=4504f725-e79f-4a41-ac96-09cef87eebfe&imgType=platelet HTTP/1.1" 200 -
+2026-03-19 10:55:39,180 - INFO - 127.0.0.1 - - [19/Mar/2026 10:55:39] "GET /Baize/img?pageUUID=4504f725-e79f-4a41-ac96-09cef87eebfe&imgType=rbc HTTP/1.1" 200 -
+2026-03-19 10:55:39,185 - INFO - 127.0.0.1 - - [19/Mar/2026 10:55:39] "GET /Baize/img?pageUUID=4504f725-e79f-4a41-ac96-09cef87eebfe&imgType=coagulation HTTP/1.1" 200 -
+2026-03-19 10:56:02,457 - INFO -  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\containmination_index_calculation.py', reloading

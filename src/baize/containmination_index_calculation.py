@@ -16,6 +16,8 @@ from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.font_manager import FontProperties
 from pandas import ExcelWriter
 
+from pyteomics import mzid
+
 matplotlib.use('Agg')
 
 
@@ -51,16 +53,45 @@ def read_file(file_path):
         return pd.read_excel(file_path)
     elif file_extension in ['csv', 'tsv', 'txt']:
         return pd.read_csv(file_path, sep='\t' if file_extension in ['tsv', 'txt'] else ',')
+
+    elif file_extension == 'mzid':
+        try:
+            reader = mzid.MzIdentML(file_path)
+            prot_list = []
+            for db_seq in reader.iterfind('DBSequence'):
+                acc = db_seq.get('accession')
+                if acc:
+                    # 1. Tenta pegar o Gene Name (ex: ALBU de ALBU_HUMAN)
+                    gene_name = acc.split('_')[0].replace('XXX_', '').replace('Contaminant_', '')
+                    prot_list.append(gene_name)
+                    
+                    # 2. Tenta pegar o Uniprot ID puro (ex: P02768 de sp|P02768|ALBU_HUMAN)
+                    if '|' in acc:
+                        uniprot_id = acc.split('|')[1]
+                        prot_list.append(uniprot_id)
+            
+            df = pd.Series(prot_list).value_counts().reset_index()
+            df.columns = ['Protein_ID', 'Intensity']
+            df['Intensity'] = pd.to_numeric(df['Intensity'], errors='coerce').fillna(0)
+            df.set_index('Protein_ID', inplace=True)
+            return df
+            
+        except Exception as e:
+            raise ValueError(f"Erro ao processar arquivo MZID: {str(e)}")
+
     else:
         raise ValueError(f"Unsupported file type: {file_extension}")
 
 
 def contamination_index(marker, pro, reverse=False, model=1, n=1):
     pattern = '|'.join(re.escape(m) for m in marker)
-    marker_pro = pro[pro.index.str.contains(pattern)]
+    pro_numeric = pro.select_dtypes(include=[np.number])
+    
+    marker_pro = pro_numeric[pro_numeric.index.str.contains(pattern, na=False)]
 
     marker_exp = marker_pro.sum(axis=0)
     total_exp = pro.sum(axis=0)
+    total_exp = total_exp.replace(0, np.nan)
     if (reverse == True):
         res = pd.DataFrame(total_exp / marker_exp)
     else:
@@ -160,13 +191,16 @@ def main(base_save_dir, pg_matrix):
     try:
         white_list_path = os.path.join(os.getcwd(), "lista_branca_urina.csv")
         black_list_path = os.path.join(os.getcwd(), "lista_negra_sangue.csv")
-        
+        risk_list_path = os.path.join(os.getcwd(), "lista_risco_proporcao.csv")
+
         urine_white = pd.read_csv(white_list_path)['Gene'].tolist()
         urine_black = pd.read_csv(black_list_path)['Gene'].tolist()
-        logger.info("Urine white/black lists loaded successfully.")
+        urine_risk = pd.read_csv(risk_list_path)['Gene'].tolist()
+
+        logger.info("Urine lists loaded successfully.")
     except Exception as e:
         logger.error(f"Could not load urine lists: {e}. Using empty lists.")
-        urine_white, urine_black = [], []
+        urine_white, urine_black, urine_risk = [], [], []
 
     platelet_marker = ["P48059", "P04899", "Q15286", "P06576", "Q93084", "P05556", "P48735", "P40197", "P24557",
                        "P05141", "P30048", "P14625", "P23229", "O60610", "O43182", "P10809", "P10720", "Q8TC12",
@@ -235,7 +269,7 @@ def main(base_save_dir, pg_matrix):
     with open('resource/baize/rbc_model.pkl', 'rb') as f:
         rbc_spline = pickle.load(f)
 
-    pg_matrix[col] = pg_matrix[col].str.upper()
+    pg_matrix[col] = pg_matrix[col].astype(str).str.upper()
     pg_matrix.index = pg_matrix[col]
     pg_matrix.index.name = None
     pg_matrix = pg_matrix[~pg_matrix[col].str.contains(';')]
@@ -248,7 +282,8 @@ def main(base_save_dir, pg_matrix):
     pg_matrix = pg_matrix[missing_rate < 0.5]
 
     png_name_list = ['Platelet_contamination_index_profile.png', 'Erythrocyte_contamination_index_profile.png',
-                     'Coagulation_contamination_index_profile.png','Urine_purity_index_profile.png','Urine_blood_contamination_profile.png']
+                     'Coagulation_contamination_index_profile.png','Urine_purity_index_profile.png','Urine_blood_contamination_profile.png',
+    'Urine_risk_overlap_profile.png']
     with PdfPages(os.path.join(outfile_prefix, 'OmniProt-based Plasma Contamination Index Profile.pdf')) as pdf:
 
         analyses = [
@@ -256,7 +291,9 @@ def main(base_save_dir, pg_matrix):
             ("rbc", rbc_marker, rbc_spline, 0.1, "#8e2122", "Red blood cell contamination index"),
             ("coagulation", coagulation_marker, 1, None, "#e19273", "Coagulation contamination index", True),
             ("urine_purity", urine_white, 1, 0.1, "#228b22", "Urine Purity Index (White List)"),
-            ("urine_blood", urine_black, 1, 0.05, "#4b0082", "Urine Blood Contamination (Black List)")
+            ("urine_blood", urine_black, 1, 0.05, "#4b0082", "Urine Blood Contamination (Black List)"),
+            ("urine_risk", urine_risk, 1, 0.2, "#ff8c00", "Urine-Blood Overlap Index (Risk List)")
+
         ]
 
         results = {}

@@ -125,3 +125,497 @@
 2026-03-18 11:52:47,837 _internal.py[line:97] INFO  * Restarting with stat
 2026-03-18 11:52:49,821 _internal.py[line:97] WARNING  * Debugger is active!
 2026-03-18 11:52:49,823 _internal.py[line:97] INFO  * Debugger PIN: 108-983-462
+2026-03-19 10:39:31,856 _internal.py[line:97] INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.19.4.214:5000
+2026-03-19 10:39:31,858 _internal.py[line:97] INFO [33mPress CTRL+C to quit[0m
+2026-03-19 10:39:31,860 _internal.py[line:97] INFO  * Restarting with stat
+2026-03-19 10:39:33,567 _internal.py[line:97] WARNING  * Debugger is active!
+2026-03-19 10:39:33,570 _internal.py[line:97] INFO  * Debugger PIN: 108-983-462
+2026-03-19 10:39:41,976 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:39:41] "[33mGET / HTTP/1.1[0m" 404 -
+2026-03-19 10:39:42,077 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:39:42] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-19 10:39:46,297 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:39:46] "GET /Baize HTTP/1.1" 200 -
+2026-03-19 10:39:46,779 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:39:46] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-19 10:39:46,790 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:39:46] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 10:39:46,792 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:39:46] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 10:39:46,877 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:39:46] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-19 10:39:47,069 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:39:47] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-19 10:39:50,162 baize_router.py[line:96] INFO upload_sample: pageUUID: 220daabd-ce1c-44e9-81ec-34f24c9c675d, fileName: pg_matrix.csv
+2026-03-19 10:39:50,165 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:39:50] "POST /Baize/uploadProtein HTTP/1.1" 200 -
+2026-03-19 10:39:54,056 containmination_index_calculation.py[line:166] INFO Urine white/black lists loaded successfully.
+2026-03-19 10:39:54,161 containmination_index_calculation.py[line:230] INFO Detected column Protein.Group as Uniprot ID.
+2026-03-19 10:39:54,213 containmination_index_calculation.py[line:245] INFO Detected sample columns: ['b1_9_rep', 'b1_7', 'b1_2', 'b1_3', 'b1_6', 'b1_pool', 'b1_5', 'b1_1', 'b1_9', 'b1_4', 'b1_8', 'b1_10', 'b2_4', 'b2_8', 'b2_6', 'b2_9', 'b2_3', 'b2_1', 'b2_10', 'b2_7', 'b2_2', 'b2_pool', 'b2_5', 'b2_9_rep']
+2026-03-19 10:39:56,547 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:39:56] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 10:39:56,564 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:39:56] "GET /Baize/img?pageUUID=220daabd-ce1c-44e9-81ec-34f24c9c675d&imgType=platelet HTTP/1.1" 200 -
+2026-03-19 10:39:56,565 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:39:56] "GET /Baize/img?pageUUID=220daabd-ce1c-44e9-81ec-34f24c9c675d&imgType=rbc HTTP/1.1" 200 -
+2026-03-19 10:39:56,567 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:39:56] "GET /Baize/img?pageUUID=220daabd-ce1c-44e9-81ec-34f24c9c675d&imgType=coagulation HTTP/1.1" 200 -
+2026-03-19 10:55:19,640 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:55:19] "GET /Baize HTTP/1.1" 200 -
+2026-03-19 10:55:19,718 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:55:19] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-19 10:55:19,725 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:55:19] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 10:55:19,725 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:55:19] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 10:55:19,818 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:55:19] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-19 10:55:19,981 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:55:19] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-19 10:55:23,359 baize_router.py[line:96] INFO upload_sample: pageUUID: 4504f725-e79f-4a41-ac96-09cef87eebfe, fileName: pg_matrix.csv
+2026-03-19 10:55:23,365 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:55:23] "POST /Baize/uploadProtein HTTP/1.1" 200 -
+2026-03-19 10:55:37,072 containmination_index_calculation.py[line:166] INFO Urine white/black lists loaded successfully.
+2026-03-19 10:55:37,187 containmination_index_calculation.py[line:230] INFO Detected column Protein.Group as Uniprot ID.
+2026-03-19 10:55:37,235 containmination_index_calculation.py[line:245] INFO Detected sample columns: ['b1_9_rep', 'b1_7', 'b1_2', 'b1_3', 'b1_6', 'b1_pool', 'b1_5', 'b1_1', 'b1_9', 'b1_4', 'b1_8', 'b1_10', 'b2_4', 'b2_8', 'b2_6', 'b2_9', 'b2_3', 'b2_1', 'b2_10', 'b2_7', 'b2_2', 'b2_pool', 'b2_5', 'b2_9_rep']
+2026-03-19 10:55:39,159 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:55:39] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 10:55:39,178 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:55:39] "GET /Baize/img?pageUUID=4504f725-e79f-4a41-ac96-09cef87eebfe&imgType=platelet HTTP/1.1" 200 -
+2026-03-19 10:55:39,180 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:55:39] "GET /Baize/img?pageUUID=4504f725-e79f-4a41-ac96-09cef87eebfe&imgType=rbc HTTP/1.1" 200 -
+2026-03-19 10:55:39,185 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:55:39] "GET /Baize/img?pageUUID=4504f725-e79f-4a41-ac96-09cef87eebfe&imgType=coagulation HTTP/1.1" 200 -
+2026-03-19 10:56:02,457 _internal.py[line:97] INFO  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\containmination_index_calculation.py', reloading
+2026-03-19 10:56:02,865 _internal.py[line:97] INFO  * Restarting with stat
+2026-03-19 10:56:12,645 _internal.py[line:97] WARNING  * Debugger is active!
+2026-03-19 10:56:12,648 _internal.py[line:97] INFO  * Debugger PIN: 108-983-462
+2026-03-19 10:56:12,736 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:56:12] "GET /Baize HTTP/1.1" 200 -
+2026-03-19 10:56:13,153 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:56:13] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 10:56:13,153 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:56:13] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-19 10:56:13,153 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:56:13] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-19 10:56:13,155 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:56:13] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 10:56:13,269 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:56:13] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-19 10:56:18,747 baize_router.py[line:96] INFO upload_sample: pageUUID: 7a9aa550-04d9-4554-ac0d-d4a6d7ec80ab, fileName: pg_matrix.csv
+2026-03-19 10:56:18,750 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:56:18] "POST /Baize/uploadProtein HTTP/1.1" 200 -
+2026-03-19 10:56:21,157 containmination_index_calculation.py[line:169] INFO Urine lists loaded successfully.
+2026-03-19 10:56:21,257 containmination_index_calculation.py[line:233] INFO Detected column Protein.Group as Uniprot ID.
+2026-03-19 10:56:21,268 containmination_index_calculation.py[line:248] INFO Detected sample columns: ['b1_9_rep', 'b1_7', 'b1_2', 'b1_3', 'b1_6', 'b1_pool', 'b1_5', 'b1_1', 'b1_9', 'b1_4', 'b1_8', 'b1_10', 'b2_4', 'b2_8', 'b2_6', 'b2_9', 'b2_3', 'b2_1', 'b2_10', 'b2_7', 'b2_2', 'b2_pool', 'b2_5', 'b2_9_rep']
+2026-03-19 10:56:23,817 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:56:23] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 10:56:23,835 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:56:23] "GET /Baize/img?pageUUID=7a9aa550-04d9-4554-ac0d-d4a6d7ec80ab&imgType=rbc HTTP/1.1" 200 -
+2026-03-19 10:56:23,835 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:56:23] "GET /Baize/img?pageUUID=7a9aa550-04d9-4554-ac0d-d4a6d7ec80ab&imgType=platelet HTTP/1.1" 200 -
+2026-03-19 10:56:23,840 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:56:23] "GET /Baize/img?pageUUID=7a9aa550-04d9-4554-ac0d-d4a6d7ec80ab&imgType=coagulation HTTP/1.1" 200 -
+2026-03-19 10:56:23,890 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:56:23] "[35m[1mGET /Baize/img?pageUUID=7a9aa550-04d9-4554-ac0d-d4a6d7ec80ab&imgType=urine_blood HTTP/1.1[0m" 500 -
+2026-03-19 10:56:23,890 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:56:23] "[35m[1mGET /Baize/img?pageUUID=7a9aa550-04d9-4554-ac0d-d4a6d7ec80ab&imgType=urine_purity HTTP/1.1[0m" 500 -
+2026-03-19 10:56:23,890 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 10:56:23] "[35m[1mGET /Baize/img?pageUUID=7a9aa550-04d9-4554-ac0d-d4a6d7ec80ab&imgType=urine_risk HTTP/1.1[0m" 500 -
+2026-03-19 10:58:29,409 _internal.py[line:97] INFO  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\baize_router.py', reloading
+2026-03-19 10:58:29,654 _internal.py[line:97] INFO  * Restarting with stat
+2026-03-19 10:58:31,443 _internal.py[line:97] WARNING  * Debugger is active!
+2026-03-19 10:58:31,447 _internal.py[line:97] INFO  * Debugger PIN: 108-983-462
+2026-03-19 11:02:01,026 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:02:01] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-03-19 11:02:01,270 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:02:01] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:02:01,270 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:02:01] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:13:03,474 _internal.py[line:97] INFO  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\baize_router.py', reloading
+2026-03-19 11:13:03,885 _internal.py[line:97] INFO  * Restarting with stat
+2026-03-19 11:13:06,525 _internal.py[line:97] WARNING  * Debugger is active!
+2026-03-19 11:13:06,528 _internal.py[line:97] INFO  * Debugger PIN: 108-983-462
+2026-03-19 11:13:06,547 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:13:06] "GET /Baize HTTP/1.1" 200 -
+2026-03-19 11:13:06,595 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:13:06] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-03-19 11:13:06,929 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:13:06] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-19 11:13:06,929 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:13:06] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:13:06,931 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:13:06] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-19 11:13:06,948 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:13:06] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:13:07,091 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:13:07] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-19 11:13:10,425 baize_router.py[line:96] INFO upload_sample: pageUUID: 1862531b-3dce-491e-9019-a9a66fddb20b, fileName: pg_matrix.csv
+2026-03-19 11:13:10,428 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:13:10] "POST /Baize/uploadProtein HTTP/1.1" 200 -
+2026-03-19 11:13:12,198 containmination_index_calculation.py[line:169] INFO Urine lists loaded successfully.
+2026-03-19 11:13:12,306 containmination_index_calculation.py[line:233] INFO Detected column Protein.Group as Uniprot ID.
+2026-03-19 11:13:12,325 containmination_index_calculation.py[line:248] INFO Detected sample columns: ['b1_9_rep', 'b1_7', 'b1_2', 'b1_3', 'b1_6', 'b1_pool', 'b1_5', 'b1_1', 'b1_9', 'b1_4', 'b1_8', 'b1_10', 'b2_4', 'b2_8', 'b2_6', 'b2_9', 'b2_3', 'b2_1', 'b2_10', 'b2_7', 'b2_2', 'b2_pool', 'b2_5', 'b2_9_rep']
+2026-03-19 11:13:14,693 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:13:14] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:13:14,714 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:13:14] "GET /Baize/img?pageUUID=1862531b-3dce-491e-9019-a9a66fddb20b&imgType=platelet HTTP/1.1" 200 -
+2026-03-19 11:13:14,715 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:13:14] "GET /Baize/img?pageUUID=1862531b-3dce-491e-9019-a9a66fddb20b&imgType=rbc HTTP/1.1" 200 -
+2026-03-19 11:13:14,718 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:13:14] "GET /Baize/img?pageUUID=1862531b-3dce-491e-9019-a9a66fddb20b&imgType=coagulation HTTP/1.1" 200 -
+2026-03-19 11:13:14,724 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:13:14] "GET /Baize/img?pageUUID=1862531b-3dce-491e-9019-a9a66fddb20b&imgType=urine_purity HTTP/1.1" 200 -
+2026-03-19 11:13:14,729 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:13:14] "GET /Baize/img?pageUUID=1862531b-3dce-491e-9019-a9a66fddb20b&imgType=urine_blood HTTP/1.1" 200 -
+2026-03-19 11:13:14,736 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:13:14] "GET /Baize/img?pageUUID=1862531b-3dce-491e-9019-a9a66fddb20b&imgType=urine_risk HTTP/1.1" 200 -
+2026-03-19 11:24:08,660 _internal.py[line:97] INFO  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\baize_router.py', reloading
+2026-03-19 11:24:09,049 _internal.py[line:97] INFO  * Restarting with stat
+2026-03-19 11:24:11,757 _internal.py[line:97] WARNING  * Debugger is active!
+2026-03-19 11:24:11,760 _internal.py[line:97] INFO  * Debugger PIN: 108-983-462
+2026-03-19 11:24:12,607 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:12] "GET /Baize HTTP/1.1" 200 -
+2026-03-19 11:24:12,654 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:12] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-03-19 11:24:12,974 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:12] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:24:12,974 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:12] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-19 11:24:12,975 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:12] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-19 11:24:12,999 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:12] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:24:13,258 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:13] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-19 11:24:26,377 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:26] "GET /Baize HTTP/1.1" 200 -
+2026-03-19 11:24:26,412 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:26] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-03-19 11:24:26,423 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:26] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:24:26,426 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:26] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:24:26,430 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:26] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-19 11:24:26,433 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:26] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-19 11:24:26,581 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:26] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-19 11:24:27,333 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:27] "GET /Baize HTTP/1.1" 200 -
+2026-03-19 11:24:27,368 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:27] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-03-19 11:24:27,375 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:27] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:24:27,379 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:27] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:24:27,384 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:27] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-19 11:24:27,385 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:24:27] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-19 11:25:33,309 _internal.py[line:97] INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.19.4.214:5000
+2026-03-19 11:25:33,309 _internal.py[line:97] INFO [33mPress CTRL+C to quit[0m
+2026-03-19 11:25:33,309 _internal.py[line:97] INFO  * Restarting with stat
+2026-03-19 11:25:34,844 _internal.py[line:97] WARNING  * Debugger is active!
+2026-03-19 11:25:34,844 _internal.py[line:97] INFO  * Debugger PIN: 108-983-462
+2026-03-19 11:25:36,412 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:25:36] "[33mGET / HTTP/1.1[0m" 404 -
+2026-03-19 11:25:38,686 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:25:38] "GET /Baize HTTP/1.1" 200 -
+2026-03-19 11:25:39,006 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:25:39] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:25:39,006 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:25:39] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:25:39,007 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:25:39] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-19 11:25:39,033 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:25:39] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-19 11:25:39,176 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:25:39] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-19 11:26:01,162 _internal.py[line:97] INFO  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\baize_router.py', reloading
+2026-03-19 11:26:01,415 _internal.py[line:97] INFO  * Restarting with stat
+2026-03-19 11:26:03,420 _internal.py[line:97] WARNING  * Debugger is active!
+2026-03-19 11:26:03,423 _internal.py[line:97] INFO  * Debugger PIN: 108-983-462
+2026-03-19 11:27:38,223 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:27:38] "GET /Baize HTTP/1.1" 200 -
+2026-03-19 11:27:38,651 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:27:38] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-19 11:27:38,651 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:27:38] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:27:38,651 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:27:38] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-19 11:27:38,653 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:27:38] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:27:38,778 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:27:38] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-19 11:27:41,382 baize_router.py[line:96] INFO upload_sample: pageUUID: 359ea663-e671-441e-b137-8494e2e41423, fileName: Prostate_Urine_01_01_27Jun11_Earth_11-04-23_msgfplus.mzid
+2026-03-19 11:27:41,471 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:27:41] "POST /Baize/uploadProtein HTTP/1.1" 200 -
+2026-03-19 11:27:42,909 baize_router.py[line:129] ERROR containmination_index_calculation error:
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\baize_router.py", line 125, in calc
+    containmination_index_calculation.main(each_base_save_dir, pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 148, in main
+    pg_matrix = read_file(pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 55, in read_file
+    raise ValueError(f"Unsupported file type: {file_extension}")
+ValueError: Unsupported file type: mzid
+2026-03-19 11:27:42,911 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:27:42] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:27:46,096 baize_router.py[line:129] ERROR containmination_index_calculation error:
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\baize_router.py", line 125, in calc
+    containmination_index_calculation.main(each_base_save_dir, pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 148, in main
+    pg_matrix = read_file(pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 55, in read_file
+    raise ValueError(f"Unsupported file type: {file_extension}")
+ValueError: Unsupported file type: mzid
+2026-03-19 11:27:46,097 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:27:46] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:27:48,128 baize_router.py[line:129] ERROR containmination_index_calculation error:
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\baize_router.py", line 125, in calc
+    containmination_index_calculation.main(each_base_save_dir, pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 148, in main
+    pg_matrix = read_file(pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 55, in read_file
+    raise ValueError(f"Unsupported file type: {file_extension}")
+ValueError: Unsupported file type: mzid
+2026-03-19 11:27:48,129 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:27:48] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:27:52,431 baize_router.py[line:129] ERROR containmination_index_calculation error:
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\baize_router.py", line 125, in calc
+    containmination_index_calculation.main(each_base_save_dir, pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 148, in main
+    pg_matrix = read_file(pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 55, in read_file
+    raise ValueError(f"Unsupported file type: {file_extension}")
+ValueError: Unsupported file type: mzid
+2026-03-19 11:27:52,432 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:27:52] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:32:42,437 _internal.py[line:97] INFO  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\containmination_index_calculation.py', reloading
+2026-03-19 11:32:43,559 _internal.py[line:97] INFO  * Restarting with stat
+2026-03-19 11:32:47,279 _internal.py[line:97] WARNING  * Debugger is active!
+2026-03-19 11:32:47,282 _internal.py[line:97] INFO  * Debugger PIN: 108-983-462
+2026-03-19 11:32:51,229 containmination_index_calculation.py[line:199] INFO Urine lists loaded successfully.
+2026-03-19 11:32:51,238 containmination_index_calculation.py[line:245] INFO No Uniprot ID or Gene ID column detected. Using the first column as the Uniprot ID column; please check whether the first column of the input file contains Uniprot IDs!
+2026-03-19 11:32:51,240 baize_router.py[line:129] ERROR containmination_index_calculation error:
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\baize_router.py", line 125, in calc
+    containmination_index_calculation.main(each_base_save_dir, pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 271, in main
+    pg_matrix[col] = pg_matrix[col].str.upper()
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\accessor.py", line 224, in __get__
+    accessor_obj = self._accessor(obj)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\strings\accessor.py", line 194, in __init__
+    self._inferred_dtype = self._validate(data)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\strings\accessor.py", line 248, in _validate
+    raise AttributeError("Can only use .str accessor with string values!")
+AttributeError: Can only use .str accessor with string values!
+2026-03-19 11:32:51,347 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:32:51] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:33:06,725 _internal.py[line:97] INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.19.4.214:5000
+2026-03-19 11:33:06,726 _internal.py[line:97] INFO [33mPress CTRL+C to quit[0m
+2026-03-19 11:33:06,727 _internal.py[line:97] INFO  * Restarting with stat
+2026-03-19 11:33:08,266 _internal.py[line:97] WARNING  * Debugger is active!
+2026-03-19 11:33:08,268 _internal.py[line:97] INFO  * Debugger PIN: 108-983-462
+2026-03-19 11:33:10,138 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:33:10] "[33mGET / HTTP/1.1[0m" 404 -
+2026-03-19 11:33:12,822 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:33:12] "GET /Baize HTTP/1.1" 200 -
+2026-03-19 11:33:13,214 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:33:13] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:33:13,214 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:33:13] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-19 11:33:13,215 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:33:13] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:33:13,231 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:33:13] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-19 11:33:13,431 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:33:13] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-19 11:33:18,760 baize_router.py[line:96] INFO upload_sample: pageUUID: 0ad6a08e-3ec2-4500-a0d1-6dd4f5c6065f, fileName: Prostate_Urine_01_01_27Jun11_Earth_11-04-23_msgfplus.mzid
+2026-03-19 11:33:19,015 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:33:19] "POST /Baize/uploadProtein HTTP/1.1" 200 -
+2026-03-19 11:33:24,846 containmination_index_calculation.py[line:199] INFO Urine lists loaded successfully.
+2026-03-19 11:33:24,852 containmination_index_calculation.py[line:245] INFO No Uniprot ID or Gene ID column detected. Using the first column as the Uniprot ID column; please check whether the first column of the input file contains Uniprot IDs!
+2026-03-19 11:33:24,853 baize_router.py[line:129] ERROR containmination_index_calculation error:
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\baize_router.py", line 125, in calc
+    containmination_index_calculation.main(each_base_save_dir, pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 271, in main
+    pg_matrix[col] = pg_matrix[col].str.upper()
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\accessor.py", line 224, in __get__
+    accessor_obj = self._accessor(obj)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\strings\accessor.py", line 194, in __init__
+    self._inferred_dtype = self._validate(data)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\strings\accessor.py", line 248, in _validate
+    raise AttributeError("Can only use .str accessor with string values!")
+AttributeError: Can only use .str accessor with string values!
+2026-03-19 11:33:24,857 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:33:24] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:34:12,531 _internal.py[line:97] INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.19.4.214:5000
+2026-03-19 11:34:12,531 _internal.py[line:97] INFO [33mPress CTRL+C to quit[0m
+2026-03-19 11:34:12,533 _internal.py[line:97] INFO  * Restarting with stat
+2026-03-19 11:34:14,336 _internal.py[line:97] WARNING  * Debugger is active!
+2026-03-19 11:34:14,339 _internal.py[line:97] INFO  * Debugger PIN: 108-983-462
+2026-03-19 11:34:15,528 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:34:15] "[33mGET / HTTP/1.1[0m" 404 -
+2026-03-19 11:34:18,977 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:34:18] "GET /Baize HTTP/1.1" 200 -
+2026-03-19 11:34:19,313 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:34:19] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-19 11:34:19,313 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:34:19] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:34:19,313 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:34:19] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-19 11:34:19,345 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:34:19] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:34:19,477 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:34:19] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-19 11:34:24,140 baize_router.py[line:96] INFO upload_sample: pageUUID: 8c864729-308c-402a-ac06-7e9d3e9182fd, fileName: Prostate_Urine_01_01_27Jun11_Earth_11-04-23_msgfplus.mzid
+2026-03-19 11:34:24,308 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:34:24] "POST /Baize/uploadProtein HTTP/1.1" 200 -
+2026-03-19 11:34:29,383 containmination_index_calculation.py[line:199] INFO Urine lists loaded successfully.
+2026-03-19 11:34:29,390 containmination_index_calculation.py[line:245] INFO No Uniprot ID or Gene ID column detected. Using the first column as the Uniprot ID column; please check whether the first column of the input file contains Uniprot IDs!
+2026-03-19 11:34:29,391 baize_router.py[line:129] ERROR containmination_index_calculation error:
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\baize_router.py", line 125, in calc
+    containmination_index_calculation.main(each_base_save_dir, pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 271, in main
+    pg_matrix[col] = pg_matrix[col].str.upper()
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\accessor.py", line 224, in __get__
+    accessor_obj = self._accessor(obj)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\strings\accessor.py", line 194, in __init__
+    self._inferred_dtype = self._validate(data)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\strings\accessor.py", line 248, in _validate
+    raise AttributeError("Can only use .str accessor with string values!")
+AttributeError: Can only use .str accessor with string values!
+2026-03-19 11:34:29,396 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:34:29] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:37:39,139 _internal.py[line:97] INFO  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\containmination_index_calculation.py', reloading
+2026-03-19 11:37:39,754 _internal.py[line:97] INFO  * Restarting with stat
+2026-03-19 11:37:42,391 _internal.py[line:97] WARNING  * Debugger is active!
+2026-03-19 11:37:42,393 _internal.py[line:97] INFO  * Debugger PIN: 108-983-462
+2026-03-19 11:37:46,210 containmination_index_calculation.py[line:199] INFO Urine lists loaded successfully.
+2026-03-19 11:37:46,216 containmination_index_calculation.py[line:245] INFO No Uniprot ID or Gene ID column detected. Using the first column as the Uniprot ID column; please check whether the first column of the input file contains Uniprot IDs!
+2026-03-19 11:37:46,234 containmination_index_calculation.py[line:278] INFO Detected sample columns: ['Intensity']
+2026-03-19 11:37:46,246 baize_router.py[line:129] ERROR containmination_index_calculation error:
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 218, in _na_arithmetic_op
+    result = func(left, right)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\computation\expressions.py", line 242, in evaluate
+    return _evaluate(op, op_str, a, b)  # type: ignore[misc]
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\computation\expressions.py", line 73, in _evaluate_standard
+    return op(a, b)
+TypeError: unsupported operand type(s) for /: 'int' and 'str'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\baize_router.py", line 125, in calc
+    containmination_index_calculation.main(each_base_save_dir, pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 309, in main
+    df = contamination_index(
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 97, in contamination_index
+    res = pd.DataFrame(marker_exp / total_exp)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\common.py", line 76, in new_method
+    return method(self, other)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\arraylike.py", line 210, in __truediv__
+    return self._arith_method(other, operator.truediv)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\series.py", line 6154, in _arith_method
+    return base.IndexOpsMixin._arith_method(self, other, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\base.py", line 1391, in _arith_method
+    result = ops.arithmetic_op(lvalues, rvalues, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 283, in arithmetic_op
+    res_values = _na_arithmetic_op(left, right, op)  # type: ignore[arg-type]
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 227, in _na_arithmetic_op
+    result = _masked_arith_op(left, right, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 163, in _masked_arith_op
+    result[mask] = op(xrav[mask], yrav[mask])
+TypeError: unsupported operand type(s) for /: 'int' and 'str'
+2026-03-19 11:37:46,323 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:37:46] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:38:00,916 _internal.py[line:97] INFO  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\containmination_index_calculation.py', reloading
+2026-03-19 11:38:01,203 _internal.py[line:97] INFO  * Restarting with stat
+2026-03-19 11:38:03,009 _internal.py[line:97] WARNING  * Debugger is active!
+2026-03-19 11:38:03,012 _internal.py[line:97] INFO  * Debugger PIN: 108-983-462
+2026-03-19 11:38:06,526 baize_router.py[line:129] ERROR containmination_index_calculation error:
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 78, in read_file
+    df.set_index('Gene_Name', inplace=True)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\frame.py", line 6144, in set_index
+    raise KeyError(f"None of {missing} are in the columns")
+KeyError: "None of ['Gene_Name'] are in the columns"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\baize_router.py", line 125, in calc
+    containmination_index_calculation.main(each_base_save_dir, pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 178, in main
+    pg_matrix = read_file(pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 82, in read_file
+    raise ValueError(f"Erro ao processar arquivo MZID: {str(e)}")
+ValueError: Erro ao processar arquivo MZID: "None of ['Gene_Name'] are in the columns"
+2026-03-19 11:38:06,531 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:38:06] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:39:03,134 _internal.py[line:97] INFO  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\containmination_index_calculation.py', reloading
+2026-03-19 11:39:03,380 _internal.py[line:97] INFO  * Restarting with stat
+2026-03-19 11:39:05,214 _internal.py[line:97] WARNING  * Debugger is active!
+2026-03-19 11:39:05,217 _internal.py[line:97] INFO  * Debugger PIN: 108-983-462
+2026-03-19 11:39:08,779 containmination_index_calculation.py[line:199] INFO Urine lists loaded successfully.
+2026-03-19 11:39:08,791 containmination_index_calculation.py[line:245] INFO No Uniprot ID or Gene ID column detected. Using the first column as the Uniprot ID column; please check whether the first column of the input file contains Uniprot IDs!
+2026-03-19 11:39:08,805 containmination_index_calculation.py[line:278] INFO Detected sample columns: ['Intensity']
+2026-03-19 11:39:08,815 baize_router.py[line:129] ERROR containmination_index_calculation error:
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 218, in _na_arithmetic_op
+    result = func(left, right)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\computation\expressions.py", line 242, in evaluate
+    return _evaluate(op, op_str, a, b)  # type: ignore[misc]
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\computation\expressions.py", line 73, in _evaluate_standard
+    return op(a, b)
+TypeError: unsupported operand type(s) for /: 'int' and 'str'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\baize_router.py", line 125, in calc
+    containmination_index_calculation.main(each_base_save_dir, pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 309, in main
+    df = contamination_index(
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 97, in contamination_index
+    res = pd.DataFrame(marker_exp / total_exp)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\common.py", line 76, in new_method
+    return method(self, other)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\arraylike.py", line 210, in __truediv__
+    return self._arith_method(other, operator.truediv)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\series.py", line 6154, in _arith_method
+    return base.IndexOpsMixin._arith_method(self, other, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\base.py", line 1391, in _arith_method
+    result = ops.arithmetic_op(lvalues, rvalues, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 283, in arithmetic_op
+    res_values = _na_arithmetic_op(left, right, op)  # type: ignore[arg-type]
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 227, in _na_arithmetic_op
+    result = _masked_arith_op(left, right, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 163, in _masked_arith_op
+    result[mask] = op(xrav[mask], yrav[mask])
+TypeError: unsupported operand type(s) for /: 'int' and 'str'
+2026-03-19 11:39:08,823 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:39:08] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:39:10,565 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:39:10] "GET /Baize HTTP/1.1" 200 -
+2026-03-19 11:39:10,958 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:39:10] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:39:10,958 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:39:10] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-19 11:39:10,959 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:39:10] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-19 11:39:10,959 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:39:10] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:39:11,089 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:39:11] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-19 11:39:16,502 baize_router.py[line:96] INFO upload_sample: pageUUID: e0c3e904-b636-4cbd-9685-e217ca88bdaf, fileName: Prostate_Urine_01_01_27Jun11_Earth_11-04-23_msgfplus.mzid
+2026-03-19 11:39:16,596 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:39:16] "POST /Baize/uploadProtein HTTP/1.1" 200 -
+2026-03-19 11:39:21,004 containmination_index_calculation.py[line:199] INFO Urine lists loaded successfully.
+2026-03-19 11:39:21,011 containmination_index_calculation.py[line:245] INFO No Uniprot ID or Gene ID column detected. Using the first column as the Uniprot ID column; please check whether the first column of the input file contains Uniprot IDs!
+2026-03-19 11:39:21,023 containmination_index_calculation.py[line:278] INFO Detected sample columns: ['Intensity']
+2026-03-19 11:39:21,030 baize_router.py[line:129] ERROR containmination_index_calculation error:
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 218, in _na_arithmetic_op
+    result = func(left, right)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\computation\expressions.py", line 242, in evaluate
+    return _evaluate(op, op_str, a, b)  # type: ignore[misc]
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\computation\expressions.py", line 73, in _evaluate_standard
+    return op(a, b)
+TypeError: unsupported operand type(s) for /: 'int' and 'str'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\baize_router.py", line 125, in calc
+    containmination_index_calculation.main(each_base_save_dir, pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 309, in main
+    df = contamination_index(
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 97, in contamination_index
+    res = pd.DataFrame(marker_exp / total_exp)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\common.py", line 76, in new_method
+    return method(self, other)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\arraylike.py", line 210, in __truediv__
+    return self._arith_method(other, operator.truediv)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\series.py", line 6154, in _arith_method
+    return base.IndexOpsMixin._arith_method(self, other, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\base.py", line 1391, in _arith_method
+    result = ops.arithmetic_op(lvalues, rvalues, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 283, in arithmetic_op
+    res_values = _na_arithmetic_op(left, right, op)  # type: ignore[arg-type]
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 227, in _na_arithmetic_op
+    result = _masked_arith_op(left, right, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 163, in _masked_arith_op
+    result[mask] = op(xrav[mask], yrav[mask])
+TypeError: unsupported operand type(s) for /: 'int' and 'str'
+2026-03-19 11:39:21,034 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:39:21] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:42:50,906 _internal.py[line:97] INFO  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\containmination_index_calculation.py', reloading
+2026-03-19 11:42:51,267 _internal.py[line:97] INFO  * Restarting with stat
+2026-03-19 11:42:53,818 _internal.py[line:97] WARNING  * Debugger is active!
+2026-03-19 11:42:53,820 _internal.py[line:97] INFO  * Debugger PIN: 108-983-462
+2026-03-19 11:42:54,988 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:42:54] "GET /Baize HTTP/1.1" 200 -
+2026-03-19 11:42:55,370 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:42:55] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-19 11:42:55,371 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:42:55] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-19 11:42:55,372 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:42:55] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:42:55,387 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:42:55] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:42:55,516 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:42:55] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-19 11:43:02,282 baize_router.py[line:96] INFO upload_sample: pageUUID: fd8d8a03-8bc0-4374-b170-bb47f76b002f, fileName: Prostate_Urine_01_01_27Jun11_Earth_11-04-23_msgfplus.mzid
+2026-03-19 11:43:02,449 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:43:02] "POST /Baize/uploadProtein HTTP/1.1" 200 -
+2026-03-19 11:43:08,298 containmination_index_calculation.py[line:204] INFO Urine lists loaded successfully.
+2026-03-19 11:43:08,308 containmination_index_calculation.py[line:250] INFO No Uniprot ID or Gene ID column detected. Using the first column as the Uniprot ID column; please check whether the first column of the input file contains Uniprot IDs!
+2026-03-19 11:43:08,319 containmination_index_calculation.py[line:283] INFO Detected sample columns: ['Intensity']
+2026-03-19 11:43:09,749 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:43:09] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:43:09,778 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:43:09] "GET /Baize/img?pageUUID=fd8d8a03-8bc0-4374-b170-bb47f76b002f&imgType=coagulation HTTP/1.1" 200 -
+2026-03-19 11:43:09,778 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:43:09] "GET /Baize/img?pageUUID=fd8d8a03-8bc0-4374-b170-bb47f76b002f&imgType=rbc HTTP/1.1" 200 -
+2026-03-19 11:43:09,778 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:43:09] "GET /Baize/img?pageUUID=fd8d8a03-8bc0-4374-b170-bb47f76b002f&imgType=platelet HTTP/1.1" 200 -
+2026-03-19 11:43:09,778 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:43:09] "GET /Baize/img?pageUUID=fd8d8a03-8bc0-4374-b170-bb47f76b002f&imgType=urine_purity HTTP/1.1" 200 -
+2026-03-19 11:43:09,779 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:43:09] "GET /Baize/img?pageUUID=fd8d8a03-8bc0-4374-b170-bb47f76b002f&imgType=urine_blood HTTP/1.1" 200 -
+2026-03-19 11:43:09,786 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:43:09] "GET /Baize/img?pageUUID=fd8d8a03-8bc0-4374-b170-bb47f76b002f&imgType=urine_risk HTTP/1.1" 200 -
+2026-03-19 11:45:35,210 _internal.py[line:97] INFO  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\containmination_index_calculation.py', reloading
+2026-03-19 11:45:35,638 _internal.py[line:97] INFO  * Restarting with stat
+2026-03-19 11:45:38,521 _internal.py[line:97] WARNING  * Debugger is active!
+2026-03-19 11:45:38,525 _internal.py[line:97] INFO  * Debugger PIN: 108-983-462
+2026-03-19 11:45:38,784 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:45:38] "GET /Baize HTTP/1.1" 200 -
+2026-03-19 11:45:39,255 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:45:39] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-19 11:45:39,255 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:45:39] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:45:39,255 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:45:39] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-19 11:45:39,274 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:45:39] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:45:39,415 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:45:39] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-19 11:45:45,853 baize_router.py[line:96] INFO upload_sample: pageUUID: 8a282e92-4d50-4fa4-adcd-287fbaf3dcfe, fileName: Prostate_Urine_01_01_27Jun11_Earth_11-04-23_msgfplus.mzid
+2026-03-19 11:45:46,084 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:45:46] "POST /Baize/uploadProtein HTTP/1.1" 200 -
+2026-03-19 11:45:52,218 containmination_index_calculation.py[line:200] INFO Urine lists loaded successfully.
+2026-03-19 11:45:52,227 containmination_index_calculation.py[line:246] INFO No Uniprot ID or Gene ID column detected. Using the first column as the Uniprot ID column; please check whether the first column of the input file contains Uniprot IDs!
+2026-03-19 11:45:52,238 containmination_index_calculation.py[line:279] INFO Detected sample columns: ['Intensity']
+2026-03-19 11:45:53,571 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:45:53] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:45:53,591 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:45:53] "GET /Baize/img?pageUUID=8a282e92-4d50-4fa4-adcd-287fbaf3dcfe&imgType=platelet HTTP/1.1" 200 -
+2026-03-19 11:45:53,594 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:45:53] "GET /Baize/img?pageUUID=8a282e92-4d50-4fa4-adcd-287fbaf3dcfe&imgType=rbc HTTP/1.1" 200 -
+2026-03-19 11:45:53,599 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:45:53] "GET /Baize/img?pageUUID=8a282e92-4d50-4fa4-adcd-287fbaf3dcfe&imgType=coagulation HTTP/1.1" 200 -
+2026-03-19 11:45:53,600 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:45:53] "GET /Baize/img?pageUUID=8a282e92-4d50-4fa4-adcd-287fbaf3dcfe&imgType=urine_purity HTTP/1.1" 200 -
+2026-03-19 11:45:53,601 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:45:53] "GET /Baize/img?pageUUID=8a282e92-4d50-4fa4-adcd-287fbaf3dcfe&imgType=urine_blood HTTP/1.1" 200 -
+2026-03-19 11:45:53,612 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:45:53] "GET /Baize/img?pageUUID=8a282e92-4d50-4fa4-adcd-287fbaf3dcfe&imgType=urine_risk HTTP/1.1" 200 -
+2026-03-19 11:45:59,223 _internal.py[line:97] INFO  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\containmination_index_calculation.py', reloading
+2026-03-19 11:45:59,485 _internal.py[line:97] INFO  * Restarting with stat
+2026-03-19 11:46:01,325 _internal.py[line:97] WARNING  * Debugger is active!
+2026-03-19 11:46:01,327 _internal.py[line:97] INFO  * Debugger PIN: 108-983-462
+2026-03-19 11:46:05,716 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:46:05] "GET /Baize HTTP/1.1" 200 -
+2026-03-19 11:46:06,094 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:46:06] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:46:06,094 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:46:06] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:46:06,094 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:46:06] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-19 11:46:06,095 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:46:06] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-19 11:46:06,216 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:46:06] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-19 11:46:09,461 baize_router.py[line:96] INFO upload_sample: pageUUID: 7407d0b4-8408-4aa2-a1bc-92fe0b192e43, fileName: Prostate_Urine_01_01_27Jun11_Earth_11-04-23_msgfplus.mzid
+2026-03-19 11:46:09,772 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:46:09] "POST /Baize/uploadProtein HTTP/1.1" 200 -
+2026-03-19 11:46:14,745 containmination_index_calculation.py[line:200] INFO Urine lists loaded successfully.
+2026-03-19 11:46:14,750 containmination_index_calculation.py[line:246] INFO No Uniprot ID or Gene ID column detected. Using the first column as the Uniprot ID column; please check whether the first column of the input file contains Uniprot IDs!
+2026-03-19 11:46:14,758 containmination_index_calculation.py[line:279] INFO Detected sample columns: ['Intensity']
+2026-03-19 11:46:15,979 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:46:15] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:46:16,000 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:46:16] "GET /Baize/img?pageUUID=7407d0b4-8408-4aa2-a1bc-92fe0b192e43&imgType=platelet HTTP/1.1" 200 -
+2026-03-19 11:46:16,003 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:46:16] "GET /Baize/img?pageUUID=7407d0b4-8408-4aa2-a1bc-92fe0b192e43&imgType=rbc HTTP/1.1" 200 -
+2026-03-19 11:46:16,006 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:46:16] "GET /Baize/img?pageUUID=7407d0b4-8408-4aa2-a1bc-92fe0b192e43&imgType=coagulation HTTP/1.1" 200 -
+2026-03-19 11:46:16,007 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:46:16] "GET /Baize/img?pageUUID=7407d0b4-8408-4aa2-a1bc-92fe0b192e43&imgType=urine_purity HTTP/1.1" 200 -
+2026-03-19 11:46:16,009 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:46:16] "GET /Baize/img?pageUUID=7407d0b4-8408-4aa2-a1bc-92fe0b192e43&imgType=urine_risk HTTP/1.1" 200 -
+2026-03-19 11:46:16,009 _internal.py[line:97] INFO 127.0.0.1 - - [19/Mar/2026 11:46:16] "GET /Baize/img?pageUUID=7407d0b4-8408-4aa2-a1bc-92fe0b192e43&imgType=urine_blood HTTP/1.1" 200 -

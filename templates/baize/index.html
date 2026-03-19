@@ -94,7 +94,7 @@
                 <div class="space-y-2">
                     <label class="block text-sm font-medium text-gray-700">Protein Matrix </label>
                     <div class="relative">
-                        <input type="file" accept=".xlsx,.csv,.tsv" class="file-input hidden" id="proteinFile">
+                        <input type="file" accept=".xlsx,.csv,.tsv,.mzid" class="file-input hidden" id="proteinFile">
                         <div class="flex items-center">
                             <button onclick="document.getElementById('proteinFile').click()" class="!rounded-button px-4 py-2 bg-white border border-gray-300 text-sm text-gray-700 hover:bg-gray-50 whitespace-nowrap">
                                 <i class="fas fa-upload mr-2"></i>Select File
@@ -132,6 +132,22 @@
                             Coagulation contamination index
                             <img id="coagulationImg" src="" alt="" class="w-full h-auto object-contain">
                         </div>
+
+                        <div class="bg-white rounded shadow-sm p-4 hidden" id="urinePurityImgDiv">
+                            Urine Purity Index (White List)
+                            <img id="urinePurityImg" src="" alt="" class="w-full h-auto object-contain">
+                        </div>
+
+                        <div class="bg-white rounded shadow-sm p-4 hidden" id="urineBloodImgDiv">
+                            Urine Blood Contamination (Black List)
+                            <img id="urineBloodImg" src="" alt="" class="w-full h-auto object-contain">
+                        </div>
+
+                        <div class="bg-white rounded shadow-sm p-4 hidden" id="urineRiskImgDiv">
+                            Urine-Blood Overlap Index (Risk List)
+                            <img id="urineRiskImg" src="" alt="" class="w-full h-auto object-contain">
+                        </div>
+
                     </div>
                     <div class="mt-6">
                         <button class="!rounded-button px-4 py-2 bg-primary text-white hover:bg-primary/90 whitespace-nowrap" id="downFileBtn">
@@ -253,6 +269,22 @@
                     var coagulationImgDivEl = document.getElementById('coagulationImgDiv')
                     coagulationImgEl.src = "/Baize/img?pageUUID=" + pageUUID + "&imgType=coagulation";
                     coagulationImgDivEl.classList.remove('hidden');
+
+                    var urinePurityImgEl = document.getElementById('urinePurityImg')
+                    var urinePurityImgDivEl = document.getElementById('urinePurityImgDiv')
+                    urinePurityImgEl.src = "/Baize/img?pageUUID=" + pageUUID + "&imgType=urine_purity";
+                    urinePurityImgDivEl.classList.remove('hidden');
+
+                    var urineBloodImgEl = document.getElementById('urineBloodImg')
+                    var urineBloodImgDivEl = document.getElementById('urineBloodImgDiv')
+                    urineBloodImgEl.src = "/Baize/img?pageUUID=" + pageUUID + "&imgType=urine_blood";
+                    urineBloodImgDivEl.classList.remove('hidden');
+
+                    var urineRiskImgEl = document.getElementById('urineRiskImg')
+                    var urineRiskImgDivEl = document.getElementById('urineRiskImgDiv')
+                    urineRiskImgEl.src = "/Baize/img?pageUUID=" + pageUUID + "&imgType=urine_risk";
+                    urineRiskImgDivEl.classList.remove('hidden');
+
                 }else {
                     alert(this.responseText);
                 }
@@ -271,6 +303,10 @@
         document.getElementById('startCalc').textContent = 'Calculating';
 
         document.getElementById('resultSection').classList.add('hidden');
+        document.getElementById('urinePurityImgDiv').classList.add('hidden');
+        document.getElementById('urineBloodImgDiv').classList.add('hidden');
+        document.getElementById('urineRiskImgDiv').classList.add('hidden');
+
         var plateletImgDivEl = document.getElementById('plateletImgDiv')
         plateletImgDivEl.classList.add('hidden');
         var rbcImgDivEl = document.getElementById('rbcImgDiv')

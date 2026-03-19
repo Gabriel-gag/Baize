@@ -141,12 +141,19 @@ def display_img():
     each_base_save_dir = os.path.join(base_save_dir, pageUUID, 'result')
     # imgPath = os.path.join(each_base_save_dir, 'OmniProt_contamination_Calculator.png')
 
-    if imgType == 'platelet':
-        imgPath = os.path.join(each_base_save_dir, 'Platelet_contamination_index_profile.png')
-    elif imgType == 'rbc':
-        imgPath = os.path.join(each_base_save_dir, 'Erythrocyte_contamination_index_profile.png')
-    elif imgType == 'coagulation':
-        imgPath = os.path.join(each_base_save_dir, 'Coagulation_contamination_index_profile.png')
+    img_map = {
+        'platelet': 'Platelet_contamination_index_profile.png',
+        'rbc': 'Erythrocyte_contamination_index_profile.png',
+        'coagulation': 'Coagulation_contamination_index_profile.png',
+        'urine_purity': 'Urine_purity_index_profile.png',  
+        'urine_blood': 'Urine_blood_contamination_profile.png',
+        'urine_risk': 'Urine_risk_overlap_profile.png'
+    }
+    imgPath = os.path.join(each_base_save_dir,img_map.get(imgType,''))
+
+    if not os.path.exists(imgPath): 
+        logger.error(f"Image not found: {imgPath}")
+        return "Image not found", 404
 
     return send_file(imgPath, mimetype='image/png')
 
@@ -193,5 +200,5 @@ def demo_matrix():
 def allowed_file(filename):
     """
     """
-    ALLOWED_EXTENSIONS = {'xlsx', 'csv', 'tsv'}
+    ALLOWED_EXTENSIONS = {'xlsx', 'csv', 'tsv','mzid'}
     return '.' in filename and filename.rsplit('.', 1)[1].lower() in ALLOWED_EXTENSIONS

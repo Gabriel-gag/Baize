@@ -1,0 +1,10 @@
+2026-03-19 11:46:14,745 - INFO - Urine lists loaded successfully.
+2026-03-19 11:46:14,750 - INFO - No Uniprot ID or Gene ID column detected. Using the first column as the Uniprot ID column; please check whether the first column of the input file contains Uniprot IDs!
+2026-03-19 11:46:14,758 - INFO - Detected sample columns: ['Intensity']
+2026-03-19 11:46:15,979 - INFO - 127.0.0.1 - - [19/Mar/2026 11:46:15] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:46:16,000 - INFO - 127.0.0.1 - - [19/Mar/2026 11:46:16] "GET /Baize/img?pageUUID=7407d0b4-8408-4aa2-a1bc-92fe0b192e43&imgType=platelet HTTP/1.1" 200 -
+2026-03-19 11:46:16,003 - INFO - 127.0.0.1 - - [19/Mar/2026 11:46:16] "GET /Baize/img?pageUUID=7407d0b4-8408-4aa2-a1bc-92fe0b192e43&imgType=rbc HTTP/1.1" 200 -
+2026-03-19 11:46:16,006 - INFO - 127.0.0.1 - - [19/Mar/2026 11:46:16] "GET /Baize/img?pageUUID=7407d0b4-8408-4aa2-a1bc-92fe0b192e43&imgType=coagulation HTTP/1.1" 200 -
+2026-03-19 11:46:16,007 - INFO - 127.0.0.1 - - [19/Mar/2026 11:46:16] "GET /Baize/img?pageUUID=7407d0b4-8408-4aa2-a1bc-92fe0b192e43&imgType=urine_purity HTTP/1.1" 200 -
+2026-03-19 11:46:16,009 - INFO - 127.0.0.1 - - [19/Mar/2026 11:46:16] "GET /Baize/img?pageUUID=7407d0b4-8408-4aa2-a1bc-92fe0b192e43&imgType=urine_risk HTTP/1.1" 200 -
+2026-03-19 11:46:16,009 - INFO - 127.0.0.1 - - [19/Mar/2026 11:46:16] "GET /Baize/img?pageUUID=7407d0b4-8408-4aa2-a1bc-92fe0b192e43&imgType=urine_blood HTTP/1.1" 200 -

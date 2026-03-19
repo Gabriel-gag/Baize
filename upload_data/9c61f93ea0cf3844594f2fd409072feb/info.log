@@ -1,0 +1,143 @@
+2026-03-19 11:34:29,383 - INFO - Urine lists loaded successfully.
+2026-03-19 11:34:29,390 - INFO - No Uniprot ID or Gene ID column detected. Using the first column as the Uniprot ID column; please check whether the first column of the input file contains Uniprot IDs!
+2026-03-19 11:34:29,391 - ERROR - containmination_index_calculation error:
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\baize_router.py", line 125, in calc
+    containmination_index_calculation.main(each_base_save_dir, pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 271, in main
+    pg_matrix[col] = pg_matrix[col].str.upper()
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\accessor.py", line 224, in __get__
+    accessor_obj = self._accessor(obj)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\strings\accessor.py", line 194, in __init__
+    self._inferred_dtype = self._validate(data)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\strings\accessor.py", line 248, in _validate
+    raise AttributeError("Can only use .str accessor with string values!")
+AttributeError: Can only use .str accessor with string values!
+2026-03-19 11:34:29,396 - INFO - 127.0.0.1 - - [19/Mar/2026 11:34:29] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:37:39,139 - INFO -  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\containmination_index_calculation.py', reloading
+2026-03-19 11:37:46,210 - INFO - Urine lists loaded successfully.
+2026-03-19 11:37:46,216 - INFO - No Uniprot ID or Gene ID column detected. Using the first column as the Uniprot ID column; please check whether the first column of the input file contains Uniprot IDs!
+2026-03-19 11:37:46,234 - INFO - Detected sample columns: ['Intensity']
+2026-03-19 11:37:46,246 - ERROR - containmination_index_calculation error:
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 218, in _na_arithmetic_op
+    result = func(left, right)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\computation\expressions.py", line 242, in evaluate
+    return _evaluate(op, op_str, a, b)  # type: ignore[misc]
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\computation\expressions.py", line 73, in _evaluate_standard
+    return op(a, b)
+TypeError: unsupported operand type(s) for /: 'int' and 'str'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\baize_router.py", line 125, in calc
+    containmination_index_calculation.main(each_base_save_dir, pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 309, in main
+    df = contamination_index(
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 97, in contamination_index
+    res = pd.DataFrame(marker_exp / total_exp)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\common.py", line 76, in new_method
+    return method(self, other)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\arraylike.py", line 210, in __truediv__
+    return self._arith_method(other, operator.truediv)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\series.py", line 6154, in _arith_method
+    return base.IndexOpsMixin._arith_method(self, other, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\base.py", line 1391, in _arith_method
+    result = ops.arithmetic_op(lvalues, rvalues, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 283, in arithmetic_op
+    res_values = _na_arithmetic_op(left, right, op)  # type: ignore[arg-type]
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 227, in _na_arithmetic_op
+    result = _masked_arith_op(left, right, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 163, in _masked_arith_op
+    result[mask] = op(xrav[mask], yrav[mask])
+TypeError: unsupported operand type(s) for /: 'int' and 'str'
+2026-03-19 11:37:46,323 - INFO - 127.0.0.1 - - [19/Mar/2026 11:37:46] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:38:00,916 - INFO -  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\containmination_index_calculation.py', reloading
+2026-03-19 11:39:08,779 - INFO - Urine lists loaded successfully.
+2026-03-19 11:39:08,791 - INFO - No Uniprot ID or Gene ID column detected. Using the first column as the Uniprot ID column; please check whether the first column of the input file contains Uniprot IDs!
+2026-03-19 11:39:08,805 - INFO - Detected sample columns: ['Intensity']
+2026-03-19 11:39:08,815 - ERROR - containmination_index_calculation error:
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 218, in _na_arithmetic_op
+    result = func(left, right)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\computation\expressions.py", line 242, in evaluate
+    return _evaluate(op, op_str, a, b)  # type: ignore[misc]
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\computation\expressions.py", line 73, in _evaluate_standard
+    return op(a, b)
+TypeError: unsupported operand type(s) for /: 'int' and 'str'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\baize_router.py", line 125, in calc
+    containmination_index_calculation.main(each_base_save_dir, pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 309, in main
+    df = contamination_index(
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 97, in contamination_index
+    res = pd.DataFrame(marker_exp / total_exp)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\common.py", line 76, in new_method
+    return method(self, other)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\arraylike.py", line 210, in __truediv__
+    return self._arith_method(other, operator.truediv)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\series.py", line 6154, in _arith_method
+    return base.IndexOpsMixin._arith_method(self, other, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\base.py", line 1391, in _arith_method
+    result = ops.arithmetic_op(lvalues, rvalues, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 283, in arithmetic_op
+    res_values = _na_arithmetic_op(left, right, op)  # type: ignore[arg-type]
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 227, in _na_arithmetic_op
+    result = _masked_arith_op(left, right, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 163, in _masked_arith_op
+    result[mask] = op(xrav[mask], yrav[mask])
+TypeError: unsupported operand type(s) for /: 'int' and 'str'
+2026-03-19 11:39:08,823 - INFO - 127.0.0.1 - - [19/Mar/2026 11:39:08] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:39:10,565 - INFO - 127.0.0.1 - - [19/Mar/2026 11:39:10] "GET /Baize HTTP/1.1" 200 -
+2026-03-19 11:39:10,958 - INFO - 127.0.0.1 - - [19/Mar/2026 11:39:10] "[36mGET /Baize/static/css/all.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:39:10,958 - INFO - 127.0.0.1 - - [19/Mar/2026 11:39:10] "[36mGET /static/baize/logo.jpg HTTP/1.1[0m" 304 -
+2026-03-19 11:39:10,959 - INFO - 127.0.0.1 - - [19/Mar/2026 11:39:10] "[36mGET /Baize/static/css/tailwind.css HTTP/1.1[0m" 304 -
+2026-03-19 11:39:10,959 - INFO - 127.0.0.1 - - [19/Mar/2026 11:39:10] "[36mGET /Baize/static/css/tailwind.min.css HTTP/1.1[0m" 304 -
+2026-03-19 11:39:11,089 - INFO - 127.0.0.1 - - [19/Mar/2026 11:39:11] "[36mGET /Baize/static/webfonts/fa-solid-900.woff2 HTTP/1.1[0m" 304 -
+2026-03-19 11:39:16,502 - INFO - upload_sample: pageUUID: e0c3e904-b636-4cbd-9685-e217ca88bdaf, fileName: Prostate_Urine_01_01_27Jun11_Earth_11-04-23_msgfplus.mzid
+2026-03-19 11:39:16,596 - INFO - 127.0.0.1 - - [19/Mar/2026 11:39:16] "POST /Baize/uploadProtein HTTP/1.1" 200 -
+2026-03-19 11:39:21,004 - INFO - Urine lists loaded successfully.
+2026-03-19 11:39:21,011 - INFO - No Uniprot ID or Gene ID column detected. Using the first column as the Uniprot ID column; please check whether the first column of the input file contains Uniprot IDs!
+2026-03-19 11:39:21,023 - INFO - Detected sample columns: ['Intensity']
+2026-03-19 11:39:21,030 - ERROR - containmination_index_calculation error:
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 218, in _na_arithmetic_op
+    result = func(left, right)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\computation\expressions.py", line 242, in evaluate
+    return _evaluate(op, op_str, a, b)  # type: ignore[misc]
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\computation\expressions.py", line 73, in _evaluate_standard
+    return op(a, b)
+TypeError: unsupported operand type(s) for /: 'int' and 'str'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\baize_router.py", line 125, in calc
+    containmination_index_calculation.main(each_base_save_dir, pg_matrix)
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 309, in main
+    df = contamination_index(
+  File "C:\Users\gabrielag\Documents\GitHub\Baize\src\baize\containmination_index_calculation.py", line 97, in contamination_index
+    res = pd.DataFrame(marker_exp / total_exp)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\common.py", line 76, in new_method
+    return method(self, other)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\arraylike.py", line 210, in __truediv__
+    return self._arith_method(other, operator.truediv)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\series.py", line 6154, in _arith_method
+    return base.IndexOpsMixin._arith_method(self, other, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\base.py", line 1391, in _arith_method
+    result = ops.arithmetic_op(lvalues, rvalues, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 283, in arithmetic_op
+    res_values = _na_arithmetic_op(left, right, op)  # type: ignore[arg-type]
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 227, in _na_arithmetic_op
+    result = _masked_arith_op(left, right, op)
+  File "C:\Users\gabrielag\AppData\Local\anaconda3\envs\Baize\lib\site-packages\pandas\core\ops\array_ops.py", line 163, in _masked_arith_op
+    result[mask] = op(xrav[mask], yrav[mask])
+TypeError: unsupported operand type(s) for /: 'int' and 'str'
+2026-03-19 11:39:21,034 - INFO - 127.0.0.1 - - [19/Mar/2026 11:39:21] "POST /Baize/calc HTTP/1.1" 200 -
+2026-03-19 11:42:50,906 - INFO -  * Detected change in 'C:\\Users\\gabrielag\\Documents\\GitHub\\Baize\\src\\baize\\containmination_index_calculation.py', reloading
